@@ -1,0 +1,548 @@
+{
+  "rows": [
+    {
+      "date": "2026-12-07",
+      "forecast": 68.46053421601057,
+      "rooms": 66.83553421601057,
+      "rate": 4100.0,
+      "static_revenue": 273842.1368640423,
+      "revenue": 274025.69028564333,
+      "available": 33.16446578398943,
+      "reason": "68% forecast occupancy at reference rate \u00b7 Monday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-08",
+      "forecast": 67.982125531906,
+      "rooms": 66.357125531906,
+      "rate": 4100.0,
+      "static_revenue": 271928.502127624,
+      "revenue": 272064.2146808146,
+      "available": 33.64287446809401,
+      "reason": "68% forecast occupancy at reference rate \u00b7 Tuesday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-09",
+      "forecast": 67.6884517492322,
+      "rooms": 66.3884517492322,
+      "rate": 4080.0,
+      "static_revenue": 270753.8069969288,
+      "revenue": 270864.8831368674,
+      "available": 33.6115482507678,
+      "reason": "68% forecast occupancy at reference rate \u00b7 Wednesday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-10",
+      "forecast": 67.51677486981477,
+      "rooms": 66.21677486981477,
+      "rate": 4080.0,
+      "static_revenue": 270067.09947925905,
+      "revenue": 270164.44146884425,
+      "available": 33.78322513018523,
+      "reason": "68% forecast occupancy at reference rate \u00b7 Thursday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-11",
+      "forecast": 72.35259222439629,
+      "rooms": 68.7775922243963,
+      "rate": 4220.0,
+      "static_revenue": 289410.36889758514,
+      "revenue": 290241.43918695237,
+      "available": 31.2224077756037,
+      "reason": "72% forecast occupancy at reference rate \u00b7 Friday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-12",
+      "forecast": 72.7255762522965,
+      "rooms": 68.8255762522965,
+      "rate": 4240.0,
+      "static_revenue": 290902.30500918604,
+      "revenue": 291820.44330973714,
+      "available": 31.1744237477035,
+      "reason": "73% forecast occupancy at reference rate \u00b7 Saturday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-13",
+      "forecast": 72.91841889531658,
+      "rooms": 69.01841889531657,
+      "rate": 4240.0,
+      "static_revenue": 291673.6755812663,
+      "revenue": 292638.0961161423,
+      "available": 30.98158110468343,
+      "reason": "73% forecast occupancy at reference rate \u00b7 Sunday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-14",
+      "forecast": 68.27964700599836,
+      "rooms": 66.65464700599836,
+      "rate": 4100.0,
+      "static_revenue": 273118.5880239934,
+      "revenue": 273284.05272459326,
+      "available": 33.345352994001644,
+      "reason": "68% forecast occupancy at reference rate \u00b7 Monday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-15",
+      "forecast": 67.97452403617949,
+      "rooms": 66.34952403617949,
+      "rate": 4100.0,
+      "static_revenue": 271898.09614471794,
+      "revenue": 272033.0485483359,
+      "available": 33.65047596382051,
+      "reason": "68% forecast occupancy at reference rate \u00b7 Tuesday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-16",
+      "forecast": 67.67427596404305,
+      "rooms": 66.37427596404305,
+      "rate": 4080.0,
+      "static_revenue": 270697.1038561722,
+      "revenue": 270807.0459332956,
+      "available": 33.62572403595695,
+      "reason": "68% forecast occupancy at reference rate \u00b7 Wednesday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-17",
+      "forecast": 67.44169233859387,
+      "rooms": 66.14169233859387,
+      "rate": 4080.0,
+      "static_revenue": 269766.7693543755,
+      "revenue": 269858.104741463,
+      "available": 33.85830766140613,
+      "reason": "67% forecast occupancy at reference rate \u00b7 Thursday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-18",
+      "forecast": 72.41857745874316,
+      "rooms": 68.84357745874317,
+      "rate": 4220.0,
+      "static_revenue": 289674.3098349726,
+      "revenue": 290519.8968758962,
+      "available": 31.15642254125683,
+      "reason": "72% forecast occupancy at reference rate \u00b7 Friday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-19",
+      "forecast": 72.75794306559075,
+      "rooms": 68.85794306559075,
+      "rate": 4240.0,
+      "static_revenue": 291031.772262363,
+      "revenue": 291957.67859810474,
+      "available": 31.142056934409254,
+      "reason": "73% forecast occupancy at reference rate \u00b7 Saturday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-20",
+      "forecast": 73.00826738016507,
+      "rooms": 69.10826738016506,
+      "rate": 4240.0,
+      "static_revenue": 292033.06952066027,
+      "revenue": 293019.05369189987,
+      "available": 30.89173261983494,
+      "reason": "73% forecast occupancy at reference rate \u00b7 Sunday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-21",
+      "forecast": 68.30714060742616,
+      "rooms": 66.68214060742616,
+      "rate": 4100.0,
+      "static_revenue": 273228.56242970465,
+      "revenue": 273396.7764904473,
+      "available": 33.31785939257384,
+      "reason": "68% forecast occupancy at reference rate \u00b7 Monday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-22",
+      "forecast": 67.9987340180011,
+      "rooms": 66.3737340180011,
+      "rate": 4100.0,
+      "static_revenue": 271994.93607200444,
+      "revenue": 272132.3094738045,
+      "available": 33.6262659819989,
+      "reason": "68% forecast occupancy at reference rate \u00b7 Tuesday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-23",
+      "forecast": 68.0348833890057,
+      "rooms": 66.4098833890057,
+      "rate": 4100.0,
+      "static_revenue": 272139.5335560228,
+      "revenue": 272280.52189492335,
+      "available": 33.5901166109943,
+      "reason": "68% forecast occupancy at reference rate \u00b7 Wednesday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-24",
+      "forecast": 67.97689698577874,
+      "rooms": 66.35189698577874,
+      "rate": 4100.0,
+      "static_revenue": 271907.5879431149,
+      "revenue": 272042.77764169284,
+      "available": 33.64810301422126,
+      "reason": "68% forecast occupancy at reference rate \u00b7 Thursday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-25",
+      "forecast": 72.94400237981148,
+      "rooms": 69.04400237981147,
+      "rate": 4240.0,
+      "static_revenue": 291776.00951924594,
+      "revenue": 292746.57009040064,
+      "available": 30.955997620188526,
+      "reason": "73% forecast occupancy at reference rate \u00b7 Friday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-26",
+      "forecast": 73.26181161411006,
+      "rooms": 69.03681161411006,
+      "rate": 4260.0,
+      "static_revenue": 293047.24645644025,
+      "revenue": 294096.81747610884,
+      "available": 30.963188385889936,
+      "reason": "73% forecast occupancy at reference rate \u00b7 Saturday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-27",
+      "forecast": 73.37497683777528,
+      "rooms": 69.14997683777528,
+      "rate": 4260.0,
+      "static_revenue": 293499.9073511011,
+      "revenue": 294578.9013289227,
+      "available": 30.850023162224716,
+      "reason": "73% forecast occupancy at reference rate \u00b7 Sunday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-28",
+      "forecast": 70.3748983328328,
+      "rooms": 67.77489833283279,
+      "rate": 4160.0,
+      "static_revenue": 281499.5933313312,
+      "revenue": 281943.5770645844,
+      "available": 32.22510166716721,
+      "reason": "70% forecast occupancy at reference rate \u00b7 Monday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-29",
+      "forecast": 70.18589857649144,
+      "rooms": 67.58589857649143,
+      "rate": 4160.0,
+      "static_revenue": 280743.59430596576,
+      "revenue": 281157.33807820437,
+      "available": 32.41410142350857,
+      "reason": "70% forecast occupancy at reference rate \u00b7 Tuesday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-30",
+      "forecast": 70.13676492494257,
+      "rooms": 67.53676492494256,
+      "rate": 4160.0,
+      "static_revenue": 280547.0596997703,
+      "revenue": 280952.94208776107,
+      "available": 32.46323507505744,
+      "reason": "70% forecast occupancy at reference rate \u00b7 Wednesday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2026-12-31",
+      "forecast": 70.0626945933515,
+      "rooms": 67.46269459335149,
+      "rate": 4160.0,
+      "static_revenue": 280250.778373406,
+      "revenue": 280644.8095083422,
+      "available": 32.537305406648514,
+      "reason": "70% forecast occupancy at reference rate \u00b7 Thursday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2027-01-01",
+      "forecast": 73.01458564352632,
+      "rooms": 69.11458564352631,
+      "rate": 4240.0,
+      "static_revenue": 292058.34257410525,
+      "revenue": 293045.84312855155,
+      "available": 30.88541435647369,
+      "reason": "73% forecast occupancy at reference rate \u00b7 Friday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2027-01-02",
+      "forecast": 73.34793191486193,
+      "rooms": 69.12293191486194,
+      "rate": 4260.0,
+      "static_revenue": 293391.7276594477,
+      "revenue": 294463.68995731184,
+      "available": 30.877068085138063,
+      "reason": "73% forecast occupancy at reference rate \u00b7 Saturday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2027-01-03",
+      "forecast": 73.46109713852717,
+      "rooms": 69.23609713852717,
+      "rate": 4260.0,
+      "static_revenue": 293844.3885541087,
+      "revenue": 294945.7738101258,
+      "available": 30.76390286147283,
+      "reason": "73% forecast occupancy at reference rate \u00b7 Sunday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2027-01-04",
+      "forecast": 71.04565093337781,
+      "rooms": 68.12065093337782,
+      "rate": 4180.0,
+      "static_revenue": 284182.60373351123,
+      "revenue": 284744.32090151927,
+      "available": 31.879349066622183,
+      "reason": "71% forecast occupancy at reference rate \u00b7 Monday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    },
+    {
+      "date": "2027-01-05",
+      "forecast": 70.5383257118956,
+      "rooms": 67.6133257118956,
+      "rate": 4180.0,
+      "static_revenue": 282153.3028475824,
+      "revenue": 282623.7014757236,
+      "available": 32.3866742881044,
+      "reason": "71% forecast occupancy at reference rate \u00b7 Tuesday \u00b7 Competitor input \u20b94,490 \u00b7 Raise rate: best modeled revenue within bounds at sensitivity 0.65",
+      "event": false
+    }
+  ],
+  "settings": {
+    "base": 4000.0,
+    "capacity": 100.0,
+    "competitor": 4490.5,
+    "sensitivity": 0.65,
+    "min_rate": 2800.0,
+    "max_rate": 5200.0,
+    "events": ""
+  },
+  "metrics": {
+    "revenue": 8469094.759707015,
+    "static_revenue": 8453062.77836001,
+    "uplift": 0.18965884635386843,
+    "occupancy": 67.71218981966675,
+    "static_occupancy": 70.44218981966674,
+    "revpar": 2823.031586569005,
+    "static_revpar": 2817.68759278667,
+    "adr": 4169.16303266427,
+    "mae": 4.154093248760121,
+    "baseline_mae": 10.170144809238767,
+    "history_days": 1071,
+    "holdout_start": "2026-11-07"
+  },
+  "importance": {
+    "weekday": 0.012457517242141936,
+    "sin_year": 0.01664570083659341,
+    "cos_year": 0.01311258142670039,
+    "event": 0.0184204145592707,
+    "relative_competitor": 0.9393637859352936,
+    "relative_rate": 0.0
+  },
+  "holdout": [
+    {
+      "date": "2026-11-07",
+      "actual": 83.0,
+      "predicted": 72.26582979660895,
+      "baseline": 69.6891891891892
+    },
+    {
+      "date": "2026-11-08",
+      "actual": 74.0,
+      "predicted": 66.15442826194996,
+      "baseline": 69.60135135135135
+    },
+    {
+      "date": "2026-11-09",
+      "actual": 60.0,
+      "predicted": 58.35012492203452,
+      "baseline": 54.38255033557047
+    },
+    {
+      "date": "2026-11-10",
+      "actual": 78.0,
+      "predicted": 76.25930346632931,
+      "baseline": 54.68456375838926
+    },
+    {
+      "date": "2026-11-11",
+      "actual": 62.0,
+      "predicted": 62.147575700449586,
+      "baseline": 54.87248322147651
+    },
+    {
+      "date": "2026-11-12",
+      "actual": 59.0,
+      "predicted": 63.15242213809971,
+      "baseline": 54.05369127516779
+    },
+    {
+      "date": "2026-11-13",
+      "actual": 73.0,
+      "predicted": 78.69155458901983,
+      "baseline": 68.95973154362416
+    },
+    {
+      "date": "2026-11-14",
+      "actual": 73.0,
+      "predicted": 77.39321507620957,
+      "baseline": 69.6891891891892
+    },
+    {
+      "date": "2026-11-15",
+      "actual": 90.0,
+      "predicted": 77.40977490526939,
+      "baseline": 69.60135135135135
+    },
+    {
+      "date": "2026-11-16",
+      "actual": 60.0,
+      "predicted": 62.856919093455296,
+      "baseline": 54.38255033557047
+    },
+    {
+      "date": "2026-11-17",
+      "actual": 54.0,
+      "predicted": 61.43131506460783,
+      "baseline": 54.68456375838926
+    },
+    {
+      "date": "2026-11-18",
+      "actual": 58.0,
+      "predicted": 62.280266601931075,
+      "baseline": 54.87248322147651
+    },
+    {
+      "date": "2026-11-19",
+      "actual": 62.0,
+      "predicted": 64.64141125955639,
+      "baseline": 54.05369127516779
+    },
+    {
+      "date": "2026-11-20",
+      "actual": 81.0,
+      "predicted": 76.87748090683363,
+      "baseline": 68.95973154362416
+    },
+    {
+      "date": "2026-11-21",
+      "actual": 81.0,
+      "predicted": 78.77490357806184,
+      "baseline": 69.6891891891892
+    },
+    {
+      "date": "2026-11-22",
+      "actual": 82.0,
+      "predicted": 77.8384404552673,
+      "baseline": 69.60135135135135
+    },
+    {
+      "date": "2026-11-23",
+      "actual": 60.0,
+      "predicted": 63.82138975236777,
+      "baseline": 54.38255033557047
+    },
+    {
+      "date": "2026-11-24",
+      "actual": 65.0,
+      "predicted": 64.21446053312748,
+      "baseline": 54.68456375838926
+    },
+    {
+      "date": "2026-11-25",
+      "actual": 60.0,
+      "predicted": 65.71449378404347,
+      "baseline": 54.87248322147651
+    },
+    {
+      "date": "2026-11-26",
+      "actual": 61.0,
+      "predicted": 66.68210173664508,
+      "baseline": 54.05369127516779
+    },
+    {
+      "date": "2026-11-27",
+      "actual": 75.0,
+      "predicted": 78.72633071642372,
+      "baseline": 68.95973154362416
+    },
+    {
+      "date": "2026-11-28",
+      "actual": 73.0,
+      "predicted": 74.33726689791864,
+      "baseline": 69.6891891891892
+    },
+    {
+      "date": "2026-11-29",
+      "actual": 86.0,
+      "predicted": 84.38093435634515,
+      "baseline": 69.60135135135135
+    },
+    {
+      "date": "2026-11-30",
+      "actual": 69.0,
+      "predicted": 64.46692996951475,
+      "baseline": 54.38255033557047
+    },
+    {
+      "date": "2026-12-01",
+      "actual": 69.0,
+      "predicted": 61.5884166701921,
+      "baseline": 54.68456375838926
+    },
+    {
+      "date": "2026-12-02",
+      "actual": 65.0,
+      "predicted": 64.12739088530601,
+      "baseline": 54.87248322147651
+    },
+    {
+      "date": "2026-12-03",
+      "actual": 70.0,
+      "predicted": 68.00335507497735,
+      "baseline": 54.05369127516779
+    },
+    {
+      "date": "2026-12-04",
+      "actual": 95.0,
+      "predicted": 99.29962715062715,
+      "baseline": 68.95973154362416
+    },
+    {
+      "date": "2026-12-05",
+      "actual": 86.0,
+      "predicted": 80.17101353532428,
+      "baseline": 69.6891891891892
+    },
+    {
+      "date": "2026-12-06",
+      "actual": 84.0,
+      "predicted": 83.67030478140944,
+      "baseline": 69.60135135135135
+    }
+  ],
+  "source": "Synthetic demonstration history"
+}
