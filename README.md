@@ -19,7 +19,7 @@ Open http://127.0.0.1:8000. On Windows activate with `.venv\Scripts\activate` in
 - Uploads a daily hotel history CSV and validates counts, dates, rates and events.
 - Trains a Random Forest regressor on occupancy fraction, forecasts 30 days at a reference rate and maps it to configured room capacity.
 - Searches 121 evenly spaced candidate rates plus the static reference rate. A capacity-scaled, assumed price-response curve estimates room sales and revenue for each candidate.
-- Shows modeled revenue, occupancy, ADR, RevPAR, daily inventory, recommended prices, rationale, chronological holdout MAE, weekday baseline, global feature importance and an actual-versus-predicted plot.
+- Shows modeled revenue, occupancy, ADR, RevPAR, daily inventory, recommended prices and rationale, a historical occupancy chart, chronological holdout MAE, weekday baseline, global feature importance and an actual-versus-predicted plot. Metric definitions are provided in the dashboard.
 - Lets a manager set rate bounds, capacity, competitor rate, price sensitivity and specific event dates. Recommendations are exportable as CSV; no actual rate is changed.
 
 ## Data schema
@@ -49,7 +49,7 @@ python -m unittest -v
 node --check static/app.js # optional, requires Node
 ```
 
-11 unit tests passed in the authoring environment. HTTP smoke verified serving HTML/CSS/JS/sample CSV, demo forecast, upload + event, and rejection of invalid input. Browser end-to-end rendering could not be verified because the environment's Chromium blocked navigation (ERR_BLOCKED_BY_ADMINISTRATOR). Run the browser acceptance checklist in AGENT_HANDOFF.md locally before submission. No production deployment has been attempted.
+11 unit tests pass in the current environment; `node --check static/app.js` passes. HTTP checks returned 200 for HTML/CSS/JS/sample CSV, the default 30-day forecast, event and sensitivity scenarios, and a sample CSV upload (30 recommendations and 1,071 history points); malformed CSV returned 400. The default API result matches the archived `data/demo_result.json` core fields exactly under the verification runtime. Headless Chromium rendered desktop (1440×1000) and mobile (390×844) layouts; fresh screenshots are in `screenshots/`. Browser interaction checks are recorded in VERIFICATION.md. No production deployment has been attempted.
 
 ## Files
 
